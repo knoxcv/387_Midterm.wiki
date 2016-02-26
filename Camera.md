@@ -1,0 +1,1 @@
+For my project I will be using an Adruino Uno, a compatible camera, and SD card reader to take a picture and save the image. I will connect each of the components with wires, and write the code in the Adruino software. 
