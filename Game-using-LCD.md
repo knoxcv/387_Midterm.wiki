@@ -1,3 +1,3 @@
 A game that will display questions on an LCD 1602 screen, and when answered correctly will generate a new question. To answer the question, the user will use a combination of the three buttons, or one of three push-buttons. If incorrect the game will restart. 
 
-The issues I've run into are in the issues tab. 
+The issues I've run into are in the issues tab. There is also an image of my circuitry. As you get see the screen come on, but no words display like they are supposed to, even if I use the "hello world" example code nothing happens. Hopefully soldering will fix this issues for me. 
